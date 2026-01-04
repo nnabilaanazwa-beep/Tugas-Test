@@ -1,0 +1,855 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\User
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 148
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 35
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 8830
+    content: "\e[?25l\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\e[4;1HInstall the latest PowerShell for new features and improvements! https://aka.ms/PSWindows\e[6;1H\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 2364
+    content: 'PS C:\Users\User> '
+  - delay: 29158
+    content: "\e[93mC"
+  - delay: 15
+    content: "\e[m"
+  - delay: 80
+    content: "\e[?25l\e[91m\e[6;17H> \e[93mC\e[90m,\e[?25h"
+  - delay: 14
+    content: "\e[m"
+  - delay: 563
+    content: "\e[?25l\e[6;17H>   \e[6;19H\e[?25h"
+  - delay: 2044
+    content: "\e[93mcm"
+  - delay: 16
+    content: "\e[m"
+  - delay: 33
+    content: "\e[?25l\e[93m\e[6;19Hcmd"
+  - delay: 12
+    content: "\e[m"
+  - delay: 91
+    content: "\e[?25h"
+  - delay: 3195
+    content: "\r\n"
+  - delay: 218
+    content: "\e[?25lMicrosoft Windows [Version 10.0.22631.6199]\r\n(c) Microsoft Corporation. All rights reserved.\e[10;1HC:\\Users\\User>\e[?25h"
+  - delay: 9032
+    content: m
+  - delay: 423
+    content: 'y'
+  - delay: 703
+    content: s
+  - delay: 312
+    content: q
+  - delay: 78
+    content: l
+  - delay: 5139
+    content: ' '
+  - delay: 808
+    content: '-'
+  - delay: 247
+    content: u
+  - delay: 243
+    content: ' '
+  - delay: 283
+    content: r
+  - delay: 198
+    content: o
+  - delay: 259
+    content: o
+  - delay: 75
+    content: t
+  - delay: 250
+    content: ' '
+  - delay: 526
+    content: '-'
+  - delay: 294
+    content: o
+  - delay: 575
+    content: "\e[?25l\e[10;29H  \e[10;29H\e[?25h"
+  - delay: 281
+    content: p
+  - delay: 1642
+    content: "\r\n"
+  - delay: 25
+    content: "\e[?25l'mysql' is not recognized as an internal or external command,\r\noperable program or batch file.\e[14;1HC:\\Users\\User>\e[?25h"
+  - delay: 1081855
+    content: '"C:\xampp\mysql\bin\mysql.exe" -u root -p'
+  - delay: 10441
+    content: "\r\n"
+  - delay: 25
+    content: "\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe - \"C:\\xampp\\mysql\\bin\\mysql.exe\"  -u root -p\a"
+  - delay: 3251
+    content: E
+  - delay: 216
+    content: nt
+  - delay: 144
+    content: e
+  - delay: 109
+    content: r
+  - delay: 64
+    content: ' '
+  - delay: 106
+    content: 'password: '
+  - delay: 6635
+    content: '*'
+  - delay: 1151
+    content: '*'
+  - delay: 659
+    content: '*'
+  - delay: 1051
+    content: '*'
+  - delay: 1337
+    content: '*'
+  - delay: 938
+    content: '*'
+  - delay: 1508
+    content: "\r\n"
+  - delay: 4613
+    content: ERROR 2002 (HY000)
+  - delay: 151
+    content: ': Can''t connect to MySQL server on ''localhost'' (10061)'
+  - delay: 199
+    content: "\r\n"
+  - delay: 874
+    content: "\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a"
+  - delay: 20
+    content: "\r\nC:\\Users\\User>"
+  - delay: 39278
+    content: '"C:\Program Files\MariaDB 12.1\bin\mysql.exe" -u root -p'
+  - delay: 1143
+    content: "\r\n\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe - \"C:\\Program Files\\MariaDB 12.1\\bin\\mysql.exe\"  -u root -p\a"
+  - delay: 693
+    content: En
+  - delay: 63
+    content: t
+  - delay: 61
+    content: e
+  - delay: 75
+    content: r
+  - delay: 105
+    content: ' p'
+  - delay: 66
+    content: as
+  - delay: 61
+    content: sw
+  - delay: 67
+    content: or
+  - delay: 75
+    content: d
+  - delay: 84
+    content: ':'
+  - delay: 43
+    content: ' '
+  - delay: 1101
+    content: '*'
+  - delay: 418
+    content: '*'
+  - delay: 730
+    content: '*'
+  - delay: 463
+    content: '*'
+  - delay: 605
+    content: '*'
+  - delay: 623
+    content: '*'
+  - delay: 2161
+    content: "\r\n"
+  - delay: 936
+    content: "\e[?25lWelcome to the MariaDB monitor.  Commands end with ; or \\g.\r\nYour MariaDB connection id is 4\r\nServer version: 12.1.2-MariaDB MariaDB Server\e[24;1H\e[?25hCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\r\n"
+  - delay: 94
+    content: "\r\n"
+  - delay: 28
+    content: "Type 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\r\n\r\n"
+  - delay: 47
+    content: 'MariaDB [(none)]> '
+  - delay: 74067
+    content: c
+  - delay: 724
+    content: r
+  - delay: 121
+    content: e
+  - delay: 1109
+    content: a
+  - delay: 526
+    content: te
+  - delay: 102
+    content: ' '
+  - delay: 669
+    content: d
+  - delay: 299
+    content: t
+  - delay: 1644
+    content: "\e[?25l\e[28;26H  \e[28;26H\e[?25h"
+  - delay: 1243
+    content: d
+  - delay: 317
+    content: a
+  - delay: 375
+    content: dt
+  - delay: 280
+    content: a
+  - delay: 377
+    content: b
+  - delay: 944
+    content: "\e[?25l\e[28;26H      \e[28;26H\e[?25h"
+  - delay: 140
+    content: "\b \b"
+  - delay: 444990
+    content: ' '
+  - delay: 653
+    content: d
+  - delay: 368
+    content: ata
+  - delay: 311
+    content: b
+  - delay: 218
+    content: a
+  - delay: 46
+    content: s
+  - delay: 217
+    content: e
+  - delay: 454
+    content: ' '
+  - delay: 583
+    content: p
+  - delay: 166
+    content: r
+  - delay: 730
+    content: "\e[?25l\e[28;35H  \e[28;35H\e[?25h"
+  - delay: 1733
+    content: p
+  - delay: 90
+    content: e
+  - delay: 246
+    content: r
+  - delay: 44
+    content: p
+  - delay: 253
+    content: u
+  - delay: 173
+    content: s
+  - delay: 1061
+    content: ;
+  - delay: 26950
+    content: "\r\n"
+  - delay: 176
+    content: ERROR 1007 (HY000)
+  - delay: 143
+    content: ": Can't create database 'perpus'; database exists\r\nMariaDB [(none)]> "
+  - delay: 19060
+    content: C
+  - delay: 211
+    content: R
+  - delay: 447
+    content: E
+  - delay: 1026
+    content: A
+  - delay: 13
+    content: T
+  - delay: 12
+    content: 'E '
+  - delay: 4057
+    content: D
+  - delay: 827
+    content: AT
+  - delay: 551
+    content: ABA
+  - delay: 100
+    content: 'SE '
+  - delay: 1473
+    content: P
+  - delay: 494
+    content: E
+  - delay: 566
+    content: RP
+  - delay: 120
+    content: UST
+  - delay: 1379
+    content: "\e[?25l\e[30;35H       \e[30;35H\e[?25h"
+  - delay: 2277
+    content: P
+  - delay: 345
+    content: E
+  - delay: 73
+    content: R
+  - delay: 999
+    content: P
+  - delay: 26
+    content: US
+  - delay: 949
+    content: ;
+  - delay: 533
+    content: "\r\nERROR 1007 (HY000): Can't create database 'perpus'; database exists\r\nMariaDB [(none)]> "
+  - delay: 14927
+    content: S
+  - delay: 223
+    content: H
+  - delay: 33
+    content: O
+  - delay: 375
+    content: W
+  - delay: 195
+    content: ' '
+  - delay: 547
+    content: D
+  - delay: 144
+    content: A
+  - delay: 129
+    content: T
+  - delay: 262
+    content: A
+  - delay: 106
+    content: B
+  - delay: 96
+    content: A
+  - delay: 134
+    content: S
+  - delay: 84
+    content: S
+  - delay: 863
+    content: "\e[?25l\e[32;24H        \e[32;24H\e[?25h"
+  - delay: 199
+    content: E
+  - delay: 632
+    content: "\b \b"
+  - delay: 670
+    content: D
+  - delay: 151
+    content: A
+  - delay: 70
+    content: T
+  - delay: 135
+    content: A
+  - delay: 178
+    content: B
+  - delay: 234
+    content: A
+  - delay: 631
+    content: S
+  - delay: 457
+    content: S
+  - delay: 798
+    content: "\e[?25l\e[32;24H        \e[32;24H\e[?25h"
+  - delay: 1151
+    content: DAT
+  - delay: 21
+    content: A
+  - delay: 142
+    content: B
+  - delay: 118
+    content: A
+  - delay: 872
+    content: S
+  - delay: 176
+    content: E
+  - delay: 403
+    content: S
+  - delay: 780
+    content: ;
+  - delay: 741
+    content: "\r\n"
+  - delay: 13
+    content: "+--------------------+\r\n| Database           |\r\n+--------------------+\r\n| information_schema |\r\n| mysql              |"
+  - delay: 8
+    content: "\r\n| penjualan_toko     |\r\n| performance_schema |\r\n| perpus             |"
+  - delay: 5
+    content: "\r\n| perpustakaan_bill  |"
+  - delay: 5
+    content: "\r\n| prpus              |\r\n| sys                |\r\n| test               |\r\n+--------------------+\r\n9 rows in set (0.033 sec)\r\n"
+  - delay: 97
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 31502
+    content: U
+  - delay: 1633
+    content: S
+  - delay: 187
+    content: E
+  - delay: 345
+    content: ' '
+  - delay: 2087
+    content: P
+  - delay: 201
+    content: E
+  - delay: 2334
+    content: "\e[?25l\e[35;23H  \e[35;23H\e[?25h"
+  - delay: 978
+    content: P
+  - delay: 119
+    content: R
+  - delay: 465
+    content: P
+  - delay: 323
+    content: U
+  - delay: 242
+    content: S
+  - delay: 2539
+    content: ;
+  - delay: 1419
+    content: "\r"
+  - delay: 67
+    content: |-
+
+      Database changed
+  - delay: 60
+    content: "\r\nMariaDB [PRPUS]>\e[1C"
+  - delay: 12173
+    content: S
+  - delay: 141
+    content: 'HOW '
+  - delay: 870
+    content: T
+  - delay: 186
+    content: A
+  - delay: 131
+    content: 'N'
+  - delay: 765
+    content: "\e[?25l\e[35;23H   \e[35;23H\e[?25h"
+  - delay: 874
+    content: B
+  - delay: 248
+    content: L
+  - delay: 171
+    content: E
+  - delay: 247
+    content: ' '
+  - delay: 633
+    content: "\b \b"
+  - delay: 203
+    content: "\e[?25l\e[35;23H   \e[35;23H\e[?25h"
+  - delay: 940
+    content: T
+  - delay: 154
+    content: A
+  - delay: 99
+    content: B
+  - delay: 685
+    content: L
+  - delay: 248
+    content: E
+  - delay: 3949
+    content: S
+  - delay: 575
+    content: ' '
+  - delay: 1788
+    content: A
+  - delay: 103
+    content: 'N'
+  - delay: 257
+    content: G
+  - delay: 601
+    content: G
+  - delay: 411
+    content: O
+  - delay: 299
+    content: T
+  - delay: 432
+    content: A
+  - delay: 658
+    content: ;
+  - delay: 823
+    content: "\r\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to u\r\n\e[34;148Huse near 'ANGGOTA' at line 1\r\nMariaDB [PRPUS]>\e[1C"
+  - delay: 2565
+    content: S
+  - delay: 149
+    content: H
+  - delay: 92
+    content: O
+  - delay: 214
+    content: W
+  - delay: 262
+    content: ' '
+  - delay: 822
+    content: T
+  - delay: 176
+    content: A
+  - delay: 126
+    content: B
+  - delay: 893
+    content: L
+  - delay: 443
+    content: E
+  - delay: 560
+    content: ' '
+  - delay: 500
+    content: A
+  - delay: 638
+    content: 'N'
+  - delay: 59
+    content: GG
+  - delay: 243
+    content: O
+  - delay: 311
+    content: T
+  - delay: 132
+    content: A
+  - delay: 864
+    content: ;
+  - delay: 621
+    content: "\r"
+  - delay: 199
+    content: "\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to u\r\n\e[34;148Huse near 'ANGGOTA' at line 1\r\nMariaDB [PRPUS]>\e[1C"
+  - delay: 3090
+    content: S
+  - delay: 379
+    content: E
+  - delay: 84
+    content: L
+  - delay: 63
+    content: E
+  - delay: 887
+    content: C
+  - delay: 16
+    content: T
+  - delay: 111
+    content: ' '
+  - delay: 984
+    content: '*'
+  - delay: 217
+    content: ' '
+  - delay: 1024
+    content: F
+  - delay: 225
+    content: R
+  - delay: 76
+    content: O
+  - delay: 178
+    content: M
+  - delay: 218
+    content: ' '
+  - delay: 355
+    content: A
+  - delay: 81
+    content: 'N'
+  - delay: 248
+    content: G
+  - delay: 110
+    content: G
+  - delay: 240
+    content: O
+  - delay: 251
+    content: T
+  - delay: 114
+    content: A
+  - delay: 613
+    content: ;
+  - delay: 337
+    content: "\r"
+  - delay: 14
+    content: |+
+
+  - delay: 204
+    content: "+------------+------------+---------------------+---------------+----------------+\r\n| Id_anggota | Nama       | Alamat              | No_telepon    | tanggal_daftar |"
+  - delay: 5
+    content: "\r\n+------------+------------+---------------------+---------------+----------------+"
+  - delay: 6
+    content: "\r\n"
+  - delay: 5
+    content: >-
+      |          1 | Reina Aura | Jl. Merpati No. 12  | 183427634743  |
+      2024-01-10     |
+  - delay: 18
+    content: "\r\n"
+  - delay: 12
+    content: '|          2 | Aulia      | J'
+  - delay: 5
+    content: l. Huntrix No. 13  | 9023742748498 | 2024-01-10     |
+  - delay: 11
+    content: "\r\n|          3 | Sams       | Jl. Kenangan No. 14 | 12326"
+  - delay: 16
+    content: '14746'
+  - delay: 139
+    content: "379 | 2024-01-10     |\r\n+------------+------------+---------------------+---------------+----------------+"
+  - delay: 15
+    content: "\r\n"
+  - delay: 82
+    content: 3 rows in set (0.130 sec)
+  - delay: 13
+    content: "\r\n"
+  - delay: 150
+    content: "\nMariaDB [PRPUS]>\e[1C"
+  - delay: 1524
+    content: S
+  - delay: 233
+    content: E
+  - delay: 428
+    content: LE
+  - delay: 246
+    content: C
+  - delay: 139
+    content: T
+  - delay: 376
+    content: ' '
+  - delay: 728
+    content: '*'
+  - delay: 266
+    content: ' '
+  - delay: 874
+    content: F
+  - delay: 467
+    content: R
+  - delay: 23
+    content: O
+  - delay: 202
+    content: M
+  - delay: 224
+    content: ' '
+  - delay: 283
+    content: B
+  - delay: 210
+    content: U
+  - delay: 200
+    content: K
+  - delay: 195
+    content: U
+  - delay: 680
+    content: ;
+  - delay: 284
+    content: "\r"
+  - delay: 14
+    content: |+
+
+  - delay: 198
+    content: >-
+      +---------+------------------------------+-----------------------+--------------+-------------------+
+  - delay: 20
+    content: "\r\n| Id_buku | Judul                        |"
+  - delay: 58
+    content: " Penulis               | Tahun_terbit | ISBN              |\r\n+---------+------------------------------+-----------------------+--------------+-------------------+"
+  - delay: 23
+    content: "\r\n|\e[1C"
+  - delay: 35
+    content: '      2 | Cerita Rakyat                | Ahdiani Nur           |         2020 | 123256621746      |'
+  - delay: 16
+    content: "\r\n|       4 | Loneliness is my best friend | Alvi Syahrin\e[1C"
+  - delay: 132
+    content: '         |         2022 | '
+  - delay: 55
+    content: 978-623-97
+  - delay: 5
+    content: 002-2-5 |
+  - delay: 13
+    content: "\r\n|       5 | Cantik itu luka              | Eka Kurniawan         |         2022 | 979-22-0798-8     |"
+  - delay: 17
+    content: "\r\n|       6 | Bumu manusia                 | Pramoedya Ananta Toer |         2002 | 9798659120        |"
+  - delay: 9
+    content: "\r\n|\e[6C"
+  - delay: 18
+    content: ' 7 | Anak '
+  - delay: 120
+    content: semua bangsa            | Pramoedya Ananta Toer |         2007 | 979-9
+  - delay: 74
+    content: "7312-4-0     |\r\n+---------+------------------------------+-----------------------+--------------+-------------------+\r\n5 rows in set (0.131 sec)\r\n"
+  - delay: 12
+    content: "\nMariaDB [PRPUS]>\e[1C"
+  - delay: 1350
+    content: S
+  - delay: 260
+    content: E
+  - delay: 401
+    content: LE
+  - delay: 729
+    content: CT
+  - delay: 430
+    content: ' '
+  - delay: 1482
+    content: "\b \b"
+  - delay: 638
+    content: "\e[?25l\e[35;18H      \e[35;18H\e[?25h"
+  - delay: 13201
+    content: S
+  - delay: 670
+    content: ELE
+  - delay: 930
+    content: C
+  - delay: 188
+    content: T
+  - delay: 1100
+    content: ' '
+  - delay: 882
+    content: AL
+  - delay: 196
+    content: AM
+  - delay: 23
+    content: A
+  - delay: 906
+    content: T
+  - delay: 10106
+    content: ' '
+  - delay: 265
+    content: F
+  - delay: 213
+    content: R
+  - delay: 70
+    content: O
+  - delay: 147
+    content: M
+  - delay: 160
+    content: ' '
+  - delay: 627
+    content: A
+  - delay: 122
+    content: 'N'
+  - delay: 279
+    content: G
+  - delay: 121
+    content: G
+  - delay: 325
+    content: O
+  - delay: 368
+    content: T
+  - delay: 185
+    content: A
+  - delay: 718
+    content: ;
+  - delay: 2564
+    content: "\r\n"
+  - delay: 138
+    content: +---------------------+
+  - delay: 12
+    content: "\r\n| ALAMAT              |\r\n+---------------------+\r\n| Jl. Merpati No. 12  |\r\n| Jl. Huntrix No. 13  |\r\n| Jl. Kenangan No. 14 |\r\n+---------------------+\r\n3 rows in set (0.045 sec)\r\n\nMariaDB [PRPUS]>\e[1C"
+  - delay: 24650
+    content: EX
+  - delay: 1652
+    content: IT
+  - delay: 5055
+    content: "\r"
+  - delay: 163
+    content: "\nBye\r\n"
+  - delay: 1318
+    content: "\e]0;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\nC:\\Users\\User>"
+  - delay: 4718
+    content: EX
+  - delay: 35
+    content: IT
+  - delay: 1609
+    content: "\r"
+  - delay: 30
+    content: |+
+
+  - delay: 17490
+    content: 'PS C:\Users\User> '
+  - delay: 8396
+    content: "\e[93mE"
+  - delay: 10
+    content: "\e[m"
+  - delay: 1070
+    content: "\e[93m\bEX"
+  - delay: 14
+    content: "\e[m"
+  - delay: 638
+    content: "\e[?25l\e[93m\e[35;19HEXI\e[?25h"
+  - delay: 18
+    content: "\e[m"
+  - delay: 544
+    content: "\e[?25l\e[92m\e[35;19HEXIT\e[?25h"
+  - delay: 16
+    content: "\e[m"
+  - delay: 9265
+    content: "\r\n"
